@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2611.41879"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-Coming%20Soon-B31B1B?logo=arxiv&amp;logoColor=white"></a>
+  <a href="https://arxiv.org/abs/2611.41879"><img alt="arXiv: 2611.41879" src="https://img.shields.io/badge/arXiv-2611.41879-B31B1B?logo=arxiv&amp;logoColor=white"></a>
   <a href="https://visual-agent-survey.github.io/"><img alt="Website — Awesome-Visual-Agent" src="https://img.shields.io/badge/Website-Awesome--Visual--Agent-007EC6"></a>
 </p>
 
@@ -549,11 +549,23 @@ Cumulative stars added since November 20, 2026, using GitHub's daily counts. The
 
 ## 📢 Citation
 
-If you find this survey helpful, please consider citing this repository in your work. Thank you for your support!
-
 <a name="arxiv-paper"></a>
 
-The arXiv link will be added here when available.
+If you find this survey helpful, please cite the paper.
+
+```bibtex
+@misc{chen2026visioneraagentsrecursive,
+  title={Vision in the Era of Agents: Toward Recursive Self-Improvement},
+  author={Dong Chen and Shuai Ge and Yu Fu and Xiangyu Ren and Zhihao Zhang and Hao Wang and Changshuo Wang and Jiayi Ji and Henghui Ding and Shuting He},
+  year={2026},
+  eprint={2611.41879},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2611.41879},
+}
+```
+
+To cite the accompanying GitHub catalogue, use this entry.
 
 ```bibtex
 @misc{chen2026VisualAgentSurvey,
