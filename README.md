@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2611.41879"><img alt="arXiv: 2611.41879" src="https://img.shields.io/badge/arXiv-2611.41879-B31B1B?logo=arxiv&amp;logoColor=white"></a>
-  <a href="https://huggingface.co/papers/2611.41879"><img alt="Hugging Face Papers: 2611.41879" src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?logo=huggingface&amp;logoColor=black"></a>
+  <a href="https://huggingface.co/papers/2611.41879"><img alt="Hugging Face Papers: 2611.41879" src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?logo=huggingface&amp;logoColor=FFD21E"></a>
   <a href="https://visual-agent-survey.github.io/"><img alt="Website — Awesome-Visual-Agent" src="https://img.shields.io/badge/Website-Awesome--Visual--Agent-007EC6"></a>
 </p>
 
