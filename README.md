@@ -90,7 +90,7 @@ Agents use new observations and execution feedback to adjust perception, plannin
 <a name="adaptive-perception"></a>
 
 <details>
-<summary><strong>🔍 Adaptive Perception</strong> (12)</summary>
+<summary><strong>🔍 Adaptive Perception</strong> (13)</summary>
 
 | 📅 Year | 🏛️ Venue | 🛠️ Method | 📝 Paper Title | 🔗 Project / Code / Data |
 | ---: | --- | --- | --- | --- |
@@ -105,6 +105,7 @@ Agents use new observations and execution feedback to adjust perception, plannin
 | 2026 | CVPR | SaPaVe | [SaPaVe: Towards Active Perception and Manipulation in Vision-Language-Action Models for Robotics](https://arxiv.org/abs/2603.12193) | — |
 | 2026 | NeurIPS | VideoTreeSearch | [Searching Videos as Trees: Self-Correcting Agents for Grounded Long Video QA](https://arxiv.org/abs/2607.16189) | — |
 | 2026 | ICLR | VideoZoomer | [VideoZoomer: Reinforcement-Learned Temporal Focusing for Long Video Reasoning](https://arxiv.org/abs/2512.22315) | — |
+| 2026 | arXiv | ViRA | [ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](https://arxiv.org/abs/2611.21605) | [Code](https://github.com/huawei-lin/ViRA) |
 | 2026 | ICLR | Visual Self-Refine | [Visual Self-Refine: A Pixel-Guided Paradigm for Accurate Chart Parsing](https://arxiv.org/abs/2602.16455) | [Code](https://github.com/InternLM/VSR) |
 
 </details>
