@@ -266,10 +266,11 @@ Agents retain changes to models, memory, skills, workflows, or training resource
 <a name="orchestration-level-evolution"></a>
 
 <details>
-<summary><strong>⚙️ Orchestration-Level Evolution</strong> (10)</summary>
+<summary><strong>⚙️ Orchestration-Level Evolution</strong> (11)</summary>
 
 | 📅 Year | 🏛️ Venue | 🛠️ Method | 📝 Paper Title | 🔗 Project / Code / Data |
 | ---: | --- | --- | --- | --- |
+| 2027 | ICLR | AutoRef | [AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation](https://arxiv.org/abs/2609.35530) | [Code](https://github.com/KuOnoda/AutoRef) |
 | 2026 | arXiv | EnactOpt | [EnactOpt: Diagnosis-Guided Harness Evolution for Embodied Agents](https://arxiv.org/abs/2610.14977) | — |
 | 2026 | arXiv | EvoGen-Harness | [EvoGen-Harness: Learning Where and How to Evolve Image-Generation Harnesses](https://arxiv.org/abs/2610.00383) | [Code](https://github.com/King-play/EvoGen-Harness) |
 | 2026 | arXiv | GUI-HARVEST | [GUI-HARVEST: Self-Improving GUI Agents through Evidence-Driven Harness Evolution](https://arxiv.org/abs/2610.00948) | — |
