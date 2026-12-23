@@ -24,7 +24,6 @@
   <a href="#taxonomy">🗺️ Taxonomy</a> &nbsp;·&nbsp;
   <a href="#l1-within-task-adaptation">🧭 Adaptation &amp; Evolution</a> &nbsp;·&nbsp;
   <a href="#benchmarks-and-datasets">📊 Benchmarks</a> &nbsp;·&nbsp;
-  <a href="#star-history">⭐ Star History</a> &nbsp;·&nbsp;
   <a href="#citation">📢 Citation</a>
 </p>
 
@@ -534,19 +533,6 @@ The survey connects methods for within-task adaptation, self-evolution, and emer
 
 </details>
 
-<a name="star-history"></a>
-
-## ⭐ Star History
-
-Cumulative stars added since November 20, 2026, using GitHub's daily counts. The chart refreshes automatically when the repository is starred and once a day. Click the chart to explore the full history on Star History.
-
-<a href="https://www.star-history.com/?repos=heshuting555%2FAwesome-Visual-Agent&amp;type=date&amp;legend=bottom-right">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="figs/star-history-since-2026-11-20-dark.svg">
-    <img alt="Star History chart of cumulative GitHub stars added since November 20, 2026" src="figs/star-history-since-2026-11-20.svg" width="800">
-  </picture>
-</a>
-
 <a name="citation"></a>
 
 ## 📢 Citation
@@ -564,16 +550,5 @@ If you find this survey helpful, please cite the paper.
   archivePrefix={arXiv},
   primaryClass={cs.CV},
   url={https://arxiv.org/abs/2611.41879},
-}
-```
-
-To cite the accompanying GitHub catalogue, use this entry.
-
-```bibtex
-@misc{chen2026VisualAgentSurvey,
-  title={{Awesome-Visual-Agent}},
-  author={Chen, Dong and Ge, Shuai and Fu, Yu and Ren, Xiangyu and Zhang, Zhihao and Wang, Hao and Wang, Changshuo and Ji, Jiayi and Ding, Henghui and He, Shuting},
-  year={2026},
-  url={https://github.com/heshuting555/Awesome-Visual-Agent}
 }
 ```
